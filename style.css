@@ -1,0 +1,42 @@
+#len
+{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+    
+}
+#upper{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+}
+#lower{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+}
+#words{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+}
+#middle{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+}
+#vowel{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+}
+#consonant{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+}
+#camel{
+    border: 2px solid black;   
+    width: 200px;               
+    height: 20px;
+}
